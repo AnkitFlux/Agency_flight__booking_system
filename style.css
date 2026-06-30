@@ -1,0 +1,187 @@
+body{
+
+    margin: 0;
+    padding: 30px;
+
+    font-family: Arial, sans-serif;
+
+    background:linear-gradient(to right,#1d2671,#4cf30a);
+
+}
+
+/* MAIN TITLE */
+
+h1{
+
+    text-align: center;
+
+    color: white;
+
+    font-size: 45px;
+
+    margin-bottom: 40px;
+
+    text-shadow: 2px 2px 5px black;
+
+}
+
+/* FORM TITLES */
+
+h2{
+
+    color: white;
+
+    text-align: center;
+
+    margin-top: 20px;
+
+}
+
+/* FORM DESIGN */
+
+form{
+
+    background: white;
+
+    width: 85%;
+
+    margin: auto;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.4);
+
+}
+
+/* LABEL STYLE */
+
+form{
+
+    font-weight: bold;
+
+    color: #333;
+
+}
+
+/* INPUTS */
+
+input,
+select{
+
+    width: 220px;
+
+    padding: 10px;
+
+    margin-top: 8px;
+
+    margin-bottom: 15px;
+
+    border-radius: 8px;
+
+    border: 1px solid #999;
+
+    font-size: 15px;
+
+}
+
+/* INPUT FOCUS */
+
+input:focus,
+select:focus{
+
+    outline: none;
+
+    border: 2px solid #1d2671;
+
+    box-shadow: 0px 0px 8px #1d2671;
+
+}
+
+/* BUTTONS */
+
+input[type=submit]{
+
+    background: linear-gradient(to right,#1d2671,#c33764);
+
+    color: white;
+
+    border: none;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+
+}
+
+/* BUTTON HOVER */
+
+input[type=submit]:hover{
+
+    transform: scale(1.05);
+
+    opacity: 0.9;
+
+}
+
+/* LINE */
+
+hr{
+
+    width: 90%;
+
+    border: 1px solid white;
+
+    margin-top: 40px;
+
+    margin-bottom: 40px;
+
+}
+
+/* SUCCESS MESSAGE */
+
+.success{
+
+    width: 60%;
+
+    margin: auto;
+
+    background: #00c853;
+
+    color: white;
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    font-size: 18px;
+
+    margin-bottom: 20px;
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    form{
+
+        width: 95%;
+
+    }
+
+    input,
+    select{
+
+        width: 100%;
+
+    }
+
+}
